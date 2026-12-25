@@ -3,6 +3,7 @@
 A conversational running coach that builds a 5K, 10K, half or full marathon plan, then revises it as you talk to it. It runs on a **local Qwen3.5-4B** with no API keys.
 
 > **Runner:** I hate hill repeats
+>
 > **Coach:** **Updated:** removed: Hills; added: Fartlek. This revised plan replaces the hills you avoid with Fartlek to keep your running fresh and engaging. [...]
 
 See [DEMO.md](DEMO.md) for a full conversation.
