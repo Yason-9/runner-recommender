@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-24",
+  "gpu": "Tesla T4 (Colab)",
+  "model": "Qwen/Qwen3.5-4B fp16",
+  "n_turns": 32,
+  "parser_fallbacks": 0,
+  "qwen_runs": [
+    {
+      "seed": 0,
+      "intent_accuracy": 0.844,
+      "intent_macro_f1": 0.819,
+      "slot_precision": 0.947,
+      "slot_recall": 0.947,
+      "slot_f1": 0.947,
+      "mean_seconds_per_turn": 3.8,
+      "lenient_intent_accuracy": 0.938
+    },
+    {
+      "seed": 1,
+      "intent_accuracy": 0.812,
+      "intent_macro_f1": 0.788,
+      "slot_precision": 0.947,
+      "slot_recall": 0.947,
+      "slot_f1": 0.947,
+      "mean_seconds_per_turn": 3.8,
+      "lenient_intent_accuracy": 0.906
+    },
+    {
+      "seed": 2,
+      "intent_accuracy": 0.844,
+      "intent_macro_f1": 0.812,
+      "slot_precision": 0.9,
+      "slot_recall": 0.947,
+      "slot_f1": 0.923,
+      "mean_seconds_per_turn": 3.91,
+      "lenient_intent_accuracy": 0.938
+    },
+    {
+      "seed": 3,
+      "intent_accuracy": 0.844,
+      "intent_macro_f1": 0.819,
+      "slot_precision": 0.854,
+      "slot_recall": 0.921,
+      "slot_f1": 0.886,
+      "mean_seconds_per_turn": 4.01,
+      "lenient_intent_accuracy": 0.938
+    },
+    {
+      "seed": 4,
+      "intent_accuracy": 0.812,
+      "intent_macro_f1": 0.788,
+      "slot_precision": 0.9,
+      "slot_recall": 0.947,
+      "slot_f1": 0.923,
+      "mean_seconds_per_turn": 3.88,
+      "lenient_intent_accuracy": 0.906
+    }
+  ],
+  "qwen_mean_sd": {
+    "intent_accuracy": [
+      0.831,
+      0.018
+    ],
+    "intent_macro_f1": [
+      0.805,
+      0.016
+    ],
+    "slot_precision": [
+      0.91,
+      0.039
+    ],
+    "slot_recall": [
+      0.942,
+      0.012
+    ],
+    "slot_f1": [
+      0.925,
+      0.025
+    ],
+    "mean_seconds_per_turn": [
+      3.88,
+      0.087
+    ],
+    "lenient_intent_accuracy": [
+      0.925,
+      0.018
+    ]
+  },
+  "rules": {
+    "intent_accuracy": 0.688,
+    "intent_macro_f1": 0.704,
+    "slot_precision": 0.963,
+    "slot_recall": 0.684,
+    "slot_f1": 0.8,
+    "lenient_intent_accuracy": 0.75
+  },
+  "planner": {
+    "norms": "figshare 16620238 (2019)",
+    "plans": 1000,
+    "plans_with_violations": 0,
+    "mean_build_ms": 218.5
+  }
+}
